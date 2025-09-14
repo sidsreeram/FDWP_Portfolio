@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siddharth Sreeram | Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Header -->
+<header>
+  <nav>
+    <h1 class="logo">Siddharth</h1>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Hi, I'm <span>Siddharth Sreeram</span></h2>
+    <p>Software Engineer | MCA Aspirant | Golang Backend Developer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <img src="profile.jpg" alt="Profile Picture">
+    <div>
+      <h2>About Me</h2>
+      <p>
+        Idealistic, future-oriented software engineer and quant researcher with solid expertise 
+        in designing effective, secure, and scalable solutions. Dedicated to building 
+        user-friendly digital experiences that surpass expectations.
+      </p>
+<a href="assets/Siddharth Sreeram_Doc.pdf" download="Siddharth_Sreeram_Resume" class="btn">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Golang</li>
+      <li>Python</li>
+      <li>Docker & Kubernetes</li>
+      <li>Microservices & gRPC</li>
+      <li>PostgreSQL, MongoDB</li>
+      <li>React, HTML5, CSS</li>
+      <li>AWS, Redis</li>
+      <li>Problem Solving & DSA</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>E-commerce Backend</h3>
+      <p>Complete backend with Golang, Microservices, JWT, GraphQL & Razorpay integration.</p>
+    </div>
+    <div class="project-card">
+      <h3>CTF Website</h3>
+      <p>Cybersecurity workshop platform with team-based participation, scoring system & admin dashboard.</p>
+    </div>
+    <div class="project-card">
+      <h3>AI Poetry Generator</h3>
+      <p>Neural network-based poetry generator with Flask interface & LSTM models.</p>
+    </div>
+    <div class="project-card">
+      <h3>Chronic Disease Prediction</h3>
+      <p>ML system predicting chronic diseases from medical reports with interpretable outputs.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:siddharthsram@gmail.com">siddharthsram@gmail.com</a></p>
+    <p>Phone: +91 8590496810</p>
+    <p>
+      <a href="https://github.com/sidsreeram" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/sidsreeram" target="_blank">LinkedIn</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Siddharth Sreeram. All Rights Reserved.</p>
+  </footer>
+  <script>
+  const toggle = document.getElementById("menu-toggle");
+  const navLinks = document.getElementById("nav-links");
+
+  toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+</script>
+
+</body>
+</html>
